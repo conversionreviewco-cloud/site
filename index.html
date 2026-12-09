@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Expert CRO analysis of your website. Find out why visitors aren't converting and what to fix first. From $49.">
+<meta name="description" content="Expert CRO analysis of your website. Find out why visitors are not converting and what to fix first. From $49.">
 <title>Conversion Review — CRO Analysis</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -325,7 +325,22 @@
     color:var(--gold-bright);letter-spacing:0.04em;
   }
   .price-card-back .btn{margin-top:18px;}
-  .pricing-note{text-align:center;font-size:13px;color:var(--slate-soft);font-style:italic;margin-top:28px;}
+  .prelaunch-bar{background:var(--navy-mid);color:var(--cream);text-align:center;font-size:14px;line-height:1.5;padding:10px 20px;border-bottom:1px solid var(--navy-line);}
+  .prelaunch-bar a{color:var(--gold-bright);text-decoration:underline;}
+  .package-card-featured{border-color:var(--gold);}
+  .advanced-row{max-width:900px;margin:24px auto 0;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 26px;border:1px dashed rgba(22,41,75,0.25);border-radius:18px;}
+  .advanced-row h3{font-size:20px;margin-bottom:6px;color:var(--ink);}
+  .advanced-row p{font-size:15px;color:var(--slate);max-width:600px;}
+  .advanced-row .btn{flex-shrink:0;border:1px solid var(--navy-deep);color:var(--navy-deep);background:transparent;}
+  .packages-grid-2{max-width:900px;margin:0 auto;}
+  .tool-picks{display:flex;flex-direction:column;gap:16px;}
+  .tool-pick{background:var(--white);border:1px solid rgba(22,41,75,0.1);border-radius:20px;padding:24px 28px;}
+  .tool-pick h3{font-size:22px;margin-bottom:6px;}
+  .tool-pick .tool-formerly{font-size:13px;color:var(--slate-soft);margin:-2px 0 8px;}
+  .tool-pick p{font-size:15px;color:var(--slate);margin-bottom:12px;}
+  .tool-pick a{color:var(--navy-deep);font-weight:600;font-size:15px;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+  @media(max-width:640px){.advanced-row{flex-direction:column;align-items:stretch;padding:20px;}.advanced-row .btn{width:100%;justify-content:center;}}
+  .pricing-note{max-width:680px;margin-left:auto;margin-right:auto;text-align:center;font-size:13px;color:var(--slate-soft);font-style:italic;margin-top:28px;}
 
   /* FINDINGS */
   .findings-layout{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;}
@@ -566,8 +581,8 @@
     <div class="nav-links">
       <a href="#packages">The Analysis</a>
       <a href="#process">Process</a>
+      <a href="#tools">Tools</a>
       <a href="#faq">FAQ</a>
-      <a href="tools.html">Tools</a>
     </div>
     <div class="nav-actions">
       <a href="#packages" class="btn btn-gold nav-cta">Get Started</a>
@@ -577,21 +592,22 @@
   <div class="mobile-menu" id="mobileMenu" hidden>
     <a href="#packages">The Analysis</a>
     <a href="#process">How it works</a>
-    <a href="#partners">Testing partners</a>
+    <a href="#tools">Testing tools</a>
     <a href="#faq">FAQ</a>
-    <a href="tools.html">Tools</a>
     <a href="#start" class="btn btn-gold">Get your analysis</a>
   </div>
 </header>
 
+<div class="prelaunch-bar" role="note">Bookings open soon. <a href="#start">Send me your site</a> and I will get back to you. No payment is taken yet.</div>
+
 <section class="hero wrap">
   <div>
-    <h1>Find out why visitors <em>aren't converting.</em></h1>
+    <h1>Find out why visitors <em>are not converting.</em></h1>
     <p class="lead">An expert review of your site, with a clear list of what to fix first.</p>
     <div class="hero-cta">
       <a href="#packages" class="btn btn-gold">Get your analysis</a>
     </div>
-    <p class="hero-note">15+ years of CRO experience · Delivered in 5–10 days</p>
+    <p class="hero-note">15+ years of CRO experience · Most analyses delivered in 5 days</p>
   </div>
 
   <div class="ab-card reveal">
@@ -641,39 +657,6 @@
   </div>
 </section>
 
-<section id="findings" class="wrap">
-  <div class="section-head reveal">
-    <span class="eyebrow">Why run an analysis</span>
-    <h2>It's easy to lose customers you've already worked hard to reach</h2>
-  </div>
-
-  <div class="findings-layout">
-    <div class="reveal">
-      <p class="findings-label">Common reasons visitors don't convert</p>
-      <ul class="findings-list">
-      <li>Unclear messaging</li>
-      <li>Weak or hidden CTAs</li>
-      <li>Journey friction</li>
-      <li>Poor mobile checkout</li>
-      <li>Confusing product info</li>
-      <li>Missing trust signals</li>
-      </ul>
-    </div>
-
-    <div class="stat-table reveal">
-      <div class="stat-table-head">
-        <span>Example</span><span>Visitors</span><span>Conv. rate</span><span>Customers</span>
-      </div>
-      <div class="stat-row">
-        <span>Current site</span><span>1,000</span><span>1%</span><span>10</span>
-      </div>
-      <div class="stat-row highlight">
-        <span>After analysis</span><span>1,000</span><span>3%</span><span><strong>30</strong></span>
-      </div>
-      <p class="stat-caption">Illustrative example only.</p>
-    </div>
-  </div>
-</section>
 
 <section id="packages" class="wrap">
   <div class="section-head reveal">
@@ -682,56 +665,52 @@
     <p>One-time and simple. No software to install.</p>
   </div>
 
-  <div class="packages-grid packages-grid-1">
-
-    <!-- THE AUDIT (3 tiers tucked inside) -->
-    <div class="package-card audit-card reveal">
-      <span class="price-tag">CRO Analysis</span>
-      <h3>Choose your depth</h3>
-      <p class="price-sub">From $49 · delivered in 5–10 days</p>
-
-      <div class="tier-tabs" role="tablist">
-        <button class="tier-tab" data-tier="quick" role="tab" aria-selected="false">Insights<em>$49</em></button>
-        <button class="tier-tab active" data-tier="cro" role="tab" aria-selected="true">CRO Analysis<em>$199</em></button>
-        <button class="tier-tab" data-tier="advanced" role="tab" aria-selected="false">Advanced<em>$999</em></button>
-      </div>
-
-      <div class="tier-panel" data-tier-panel="quick" hidden>
-        <ul>
-          <li>1 landing page review</li>
-          <li>Up to 5 quick-win recommendations</li>
-          <li>Expert review only</li>
-          <li>Delivered in 5 days</li>
-        </ul>
-      </div>
-      <div class="tier-panel" data-tier-panel="cro">
-        <span class="tier-badge">Most popular</span>
-        <ul>
-          <li>Up to 5 key pages</li>
-          <li>Full journey review across those pages</li>
-          <li>Up to 12 quick wins</li>
-          <li>UX recommendations for those pages</li>
-          <li>Delivered in 5 days</li>
-        </ul>
-      </div>
-      <div class="tier-panel" data-tier-panel="advanced" hidden>
-        <span class="tier-badge">Optional free consultation · up to 30 min</span>
-        <ul>
-          <li>Up to 5 key pages</li>
-          <li>Data analysis included</li>
-          <li>UX + conversion recommendations</li>
-          <li>Up to 10 A/B test ideas</li>
-          <li>Up to 20 improvements</li>
-          <li>Delivered in 5–10 days</li>
-        </ul>
-      </div>
-
-      <a href="#start" class="btn btn-gold" id="tierCta" data-prefill="tier">Continue with CRO Analysis · $199</a>
+  <div class="packages-grid packages-grid-2">
+    <div class="package-card reveal">
+      <span class="price-tag">Insights</span>
+      <h3>One page, quick wins</h3>
+      <p class="price-amount">$49</p>
+      <p class="price-sub">Delivered in 5 days</p>
+      <ul>
+        <li>Review of 1 landing page</li>
+        <li>Up to 5 quick-win recommendations</li>
+        <li>Expert review, no setup needed</li>
+      </ul>
+      <a href="#start" class="btn btn-gold" data-prefill="quick">Ask about Insights · $49</a>
     </div>
 
+    <div class="package-card package-card-featured reveal">
+      <span class="price-tag">CRO Analysis</span>
+      <h3>Your full journey</h3>
+      <p class="price-amount">$199</p>
+      <p class="price-sub">Delivered in 5 days · Most popular</p>
+      <ul>
+        <li>Up to 5 key pages</li>
+        <li>Full journey review across those pages</li>
+        <li>5–10 quick wins</li>
+        <li>UX recommendations for each page</li>
+      </ul>
+      <a href="#start" class="btn btn-gold" data-prefill="cro">Ask about CRO Analysis · $199</a>
+    </div>
   </div>
-  <p class="pricing-note">I take on a limited number each week so I can give each one proper attention. Payment is made via PayPal before work begins.</p>
 
+  <div class="advanced-row reveal">
+    <div>
+      <h3>Advanced analysis · $999</h3>
+      <p>For larger sites that want a data-led review: up to 5 pages with your analytics, up to 10 A/B test ideas, up to 20 improvements and an optional 30-minute call. Delivered in 5–10 days.</p>
+    </div>
+    <a href="#start" class="btn btn-ghost-light" data-prefill="advanced">Ask about Advanced</a>
+  </div>
+
+  <div class="advanced-row reveal">
+    <div>
+      <h3>AI results review · $49</h3>
+      <p>Already have analysis or test ideas from an AI tool? Send me up to 3 AI analyses and I will score up to 10 ideas, so you know which are worth your time. Delivered in 5 days.</p>
+    </div>
+    <a href="#start" class="btn btn-ghost-light" data-prefill="ideas">Ask about an AI review</a>
+  </div>
+
+  <p class="pricing-note">I take on a limited number each week so I can give each one proper attention. Bookings open soon. Send your details now and I will be in touch to talk it through. No payment is taken yet.</p>
 </section>
 <section id="process" class="wrap">
   <div class="section-head reveal">
@@ -743,82 +722,56 @@
     <div class="process-item reveal">
       <div class="process-num">01</div>
       <div class="process-body">
-        <h3>Choose</h3>
-        <p>Pick your analysis depth.</p>
+        <h3>Send your details</h3>
+        <p>Pick a package and tell me about your site and goal using the <a href="#start" style="color:var(--gold);text-decoration:underline;">form</a>.</p>
       </div>
     </div>
     <div class="process-item reveal">
       <div class="process-num">02</div>
       <div class="process-body">
-        <h3>Submit</h3>
-        <p>Send your site and goal via the <a href="#start" style="color:var(--gold);text-decoration:underline;">form</a>.</p>
+        <h3>I review your site</h3>
+        <p>Once you have confirmed and paid via PayPal, I go through your pages and conversion journey.</p>
       </div>
     </div>
     <div class="process-item reveal">
       <div class="process-num">03</div>
       <div class="process-body">
-        <h3>Pay</h3>
-        <p>Pay via PayPal. Your analysis begins once payment is received.</p>
-      </div>
-    </div>
-    <div class="process-item reveal">
-      <div class="process-num">04</div>
-      <div class="process-body">
-        <h3>Review</h3>
-        <p>I review your site and conversion journey.</p>
-      </div>
-    </div>
-    <div class="process-item reveal">
-      <div class="process-num">05</div>
-      <div class="process-body">
-        <h3>Receive</h3>
-        <p>Findings arrive in 5–10 days.</p>
+        <h3>Get your findings</h3>
+        <p>A clear, prioritised list of what to fix first, in 5 days (5–10 for Advanced).</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="partners" class="wrap">
+<section id="tools" class="wrap">
   <div class="partners-layout">
     <div class="partners-copy reveal">
       <div class="section-head">
-        <span class="eyebrow">Testing partners</span>
-        <h2>Ready to start testing? I'll point you to the right tool</h2>
+        <span class="eyebrow">Testing tools</span>
+        <h2>Ready to test? I will help you pick the right tool</h2>
       </div>
-      <p>Your analysis shows what to test. When you're ready, I can recommend a testing tool that fits your site and budget, with partner rates where available.</p>
-      <ul class="check-list">
-        <li>Free consultation (up to 30 minutes) to help you choose, based on your site, traffic and budget</li>
-        <li>Partner rates where available</li>
-        <li>I analyse and advise, and you or your team run the tests</li>
-        <li>Other UX tools on request: heatmaps, analytics, feedback</li>
-      </ul>
+      <p>Your analysis shows what to test. When you are ready to run tests, here are two platforms I work with. I can also advise on other tools if neither is the right fit, in a free call of up to 30 minutes, with partner rates where available.</p>
       <div class="partners-actions">
-        <a href="tools.html" class="btn btn-gold">See recommended tools</a>
-        <a href="#start" class="btn btn-outline" data-prefill="tools">Request a free consultation</a>
+        <a href="#start" class="btn btn-gold" data-prefill="tools">Request a free consultation</a>
       </div>
       <p class="partners-note">Some links are affiliate links, so I may earn a commission if you sign up.</p>
     </div>
-    <div class="partners-steps reveal">
-      <ol>
-        <li><span>1</span><div><h3>Get your analysis</h3><p>Know what to fix and what to test first.</p></div></li>
-        <li><span>2</span><div><h3>Pick a testing tool</h3><p>I'll help you choose one that fits.</p></div></li>
-        <li><span>3</span><div><h3>Run your tests</h3><p>Put the ideas from your analysis to work.</p></div></li>
-      </ol>
+    <div class="tool-picks reveal">
+      <div class="tool-pick">
+        <h3>Wingify</h3>
+        <p class="tool-formerly">Previously known as VWO and AB Tasty</p>
+        <p>Wingify is an AI-powered digital experience optimization platform enabling businesses to improve conversions through experimentation, personalization, behavioural analytics, and feature management.</p>
+        <a href="https://wingify.com" target="_blank" rel="noopener sponsored">Visit Wingify</a>
+      </div>
+      <div class="tool-pick">
+        <h3>Conductrics</h3>
+        <p>Conductrics is an experimentation and optimization platform enabling teams to run A/B tests, adaptive optimization, and built-in customer surveys, across both client-side and server-side experiences.</p>
+        <a href="https://conductrics.com" target="_blank" rel="noopener sponsored">Visit Conductrics</a>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="ideas" class="wrap">
-  <div class="section-head reveal">
-    <span class="eyebrow">Already have ideas?</span>
-    <h2>Got AI ideas or hypotheses, but no testing tool?</h2>
-    <p>Send me up to 3 AI analyses and I'll score up to 10 ideas, so you know which are worth your time.</p>
-  </div>
-  <div class="ideas-cta reveal">
-    <p class="ideas-price">$49 · one-time review</p>
-    <a href="#start" class="btn btn-gold" data-prefill="ideas">Reach out for more</a>
-  </div>
-</section>
 
 
 <section id="faq" class="wrap">
@@ -827,16 +780,12 @@
     <h2>Questions, answered</h2>
   </div>
   <div class="faq-list reveal">
-    <details><summary>How do I pay?</summary><p>Payment is made through PayPal. After you send the form, you'll see a PayPal button, or I'll email you a payment link. You can usually pay by card without a PayPal account.</p></details>
+    <details><summary>How do I pay?</summary><p>I am not taking payments just yet, as bookings open soon. You can send your details now and we will talk it through first. When bookings open, payment will be through PayPal, and you can usually pay by card without a PayPal account.</p></details>
     <details><summary>When does the work start?</summary><p>Work starts as soon as your payment has been received. Delivery times (5 days for Insights and CRO Analysis, 5–10 days for Advanced) count from when I have your payment and anything I need from you, so sending what I ask for quickly helps me deliver on time.</p></details>
     <details><summary>Do you offer refunds?</summary><p>No. All payments are final and non-refundable, as work begins as soon as payment is received. I want you to feel confident before you buy, so please ask me any questions first.</p></details>
-    <details><summary>What do you need from me?</summary><p>Your website address and what you'd like visitors to do. For Advanced, I'll also ask for read-only access to your analytics.</p></details>
-    <details><summary>What exactly is included?</summary><p>Each package lists what you get, including its limits, such as the number of pages, quick wins and ideas. Anything beyond that isn't included, but please ask if you'd like more.</p></details>
-    <details><summary>Do you make the changes for me?</summary><p>No. The analysis shows you what to fix and in what order, and you or your team make the changes and run any tests.</p></details>
-    <details><summary>Can you guarantee results?</summary><p>No. Results depend on your site, your audience and how the recommendations are applied, so I can't guarantee them. The calculator on this page is an illustration, not a prediction.</p></details>
-    <details><summary>Are the consultations really free?</summary><p>Yes. The optional consultation with Advanced and the tool-choosing consultation are both free, up to 30 minutes each.</p></details>
-    <details><summary>Do you earn commission on tools?</summary><p>Some tool links are affiliate links, so I may earn a commission if you sign up. It doesn't change which tools I recommend, and I'll always be open about it.</p></details>
-    <details><summary>Where does my information go?</summary><p>Form details are emailed to me through FormSubmit, and payments are handled by PayPal. Thank you for trusting me with your details. See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms</a>.</p></details>
+    <details><summary>What do you need from me?</summary><p>Your website address and what you would like visitors to do. For Advanced, I will also ask for read-only access to your analytics.</p></details>
+    <details><summary>Can you guarantee results?</summary><p>No. Results depend on your site, your audience and how the recommendations are applied, so I cannot guarantee them. The calculator on this page is an illustration, not a prediction.</p></details>
+    <details><summary>Do you earn commission on tools?</summary><p>The Wingify and Conductrics links may be affiliate links, so I may earn a commission if you sign up. It does not change which tools I recommend, and I will always be open about it.</p></details>
   </div>
 </section>
 
@@ -844,7 +793,7 @@
   <div class="section-head reveal">
     <span class="eyebrow">Get started</span>
     <h2>Tell me about your site</h2>
-    <p>Thank you for getting in touch. It only takes a minute, and I'll reply by email to confirm.</p>
+    <p>Thank you for getting in touch. It only takes a minute, and I will reply by email to confirm.</p>
   </div>
 
   <form id="intakeForm" class="intake reveal">
@@ -854,8 +803,8 @@
         <option value="Insights — $49">Insights · $49</option>
         <option value="CRO Analysis — $199" selected>CRO Analysis · $199</option>
         <option value="Advanced analysis — $999">Advanced analysis · $999</option>
-        <option value="AI ideas review — $49">AI ideas review · $49</option>
-        <option value="Tool recommendation — free consultation">Help choosing a tool · free consultation (up to 30 min)</option>
+        <option value="AI results review — $49">AI results review · $49</option>
+        <option value="Tool recommendation — free consultation">Help choosing A/B testing tools · free call (up to 30 min)</option>
       </select>
     </div>
     <div class="field-row">
@@ -878,17 +827,17 @@
     </div>
     <div class="field">
       <label for="f_notes">Anything else? (optional)</label>
-      <textarea id="f_notes" name="notes" placeholder="For an AI ideas review: paste up to 3 AI analyses and up to 10 ideas"></textarea>
+      <textarea id="f_notes" name="notes" placeholder="e.g. what you have already tried. For an AI results review, paste your AI analyses here."></textarea>
     </div>
     <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
     <button type="submit" class="btn btn-gold" id="intakeSubmit">Send my details</button>
     <p class="form-status" id="intakeStatus" role="status" aria-live="polite"></p>
-    <p class="form-note">Your details are emailed to me via FormSubmit. To keep things fair for everyone, payment is made via PayPal before work begins and is non-refundable. By sending this you agree to the <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>.</p>
+    <p class="form-note">Your details are emailed to me via FormSubmit. No payment is taken yet; I will reply by email to talk it through. By sending this you agree to the <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>.</p>
   </form>
 
   <div class="intake-success" id="intakeSuccess" hidden>
-    <h3>Thank you, I've got it.</h3>
-    <p id="intakeSuccessMsg">I'll email you shortly to confirm next steps.</p>
+    <h3>Thank you, I have got it.</h3>
+    <p id="intakeSuccessMsg">I will email you shortly to confirm next steps.</p>
     <a href="#" class="btn btn-gold" id="payBtn" hidden target="_blank" rel="noopener">Pay with PayPal to start</a>
     <a href="#" class="btn btn-ghost-light" id="bookBtn" hidden target="_blank" rel="noopener">Book your consultation</a>
   </div>
@@ -1011,7 +960,7 @@
     'Insights — $49': '',
     'CRO Analysis — $199': '',
     'Advanced analysis — $999': '',
-    'AI ideas review — $49': ''
+    'AI results review — $49': ''
   };
 
   var PAY_DIRECT = false;  // false: package buttons open the form first, then show a Pay button (right for PayPal). true: buttons go straight to the payment link (only if that link collects their website and goal)
@@ -1023,14 +972,15 @@
 
   var tierInfo = { quick:{label:'Insights', price:'$49', value:'Insights — $49'},
                    cro:{label:'CRO Analysis', price:'$199', value:'CRO Analysis — $199'},
-                   advanced:{label:'Advanced', price:'$999', value:'Advanced analysis — $999'} };
+                   advanced:{label:'Advanced', price:'$999', value:'Advanced analysis — $999'},
+                   ideas:{label:'AI results review', price:'$49', value:'AI results review — $49'} };
   var cta = document.getElementById('tierCta');
   function activeTier(){ var a = document.querySelector('.tier-tab.active'); return a ? a.getAttribute('data-tier') : 'cro'; }
   function refreshCta(){
     var t = tierInfo[activeTier()]; if(!cta || !t) return;
     var link = PAYMENT_LINKS[t.value];
     if(link && PAY_DIRECT){ cta.href = link; cta.setAttribute('target','_blank'); cta.setAttribute('rel','noopener'); cta.removeAttribute('data-prefill'); cta.textContent = 'Pay & get started · ' + t.price; }
-    else { cta.href = '#start'; cta.removeAttribute('target'); cta.setAttribute('data-prefill','tier'); cta.textContent = 'Continue with ' + t.label + ' · ' + t.price; }
+    else { cta.href = '#start'; cta.removeAttribute('target'); cta.setAttribute('data-prefill','tier'); cta.textContent = 'Ask about ' + t.label + ' · ' + t.price; }
   }
   document.querySelectorAll('.tier-tab').forEach(function(b){ b.addEventListener('click', refreshCta); });
   refreshCta();
@@ -1038,14 +988,13 @@
   document.querySelectorAll('[data-prefill]').forEach(function(el){
     el.addEventListener('click', function(){
       var k = el.getAttribute('data-prefill');
-      if(k === 'tier'){ select.value = tierInfo[activeTier()].value; }
-      else if(k === 'ideas'){ select.value = 'AI ideas review — $49'; }
+      if(tierInfo[k]){ select.value = tierInfo[k].value; }
       else if(k === 'tools'){ select.value = 'Tool recommendation — free consultation'; }
     });
   });
   var q = new URLSearchParams(window.location.search).get('interest');
+  if(q === 'ideas'){ select.value = 'AI results review — $49'; }
   if(q === 'tools'){ select.value = 'Tool recommendation — free consultation'; }
-  if(q === 'ideas'){ select.value = 'AI ideas review — $49'; }
 
   var status = document.getElementById('intakeStatus');
   var btn = document.getElementById('intakeSubmit');
@@ -1075,13 +1024,12 @@
         var msg = document.getElementById('intakeSuccessMsg');
         pay.hidden = true; book.hidden = true;
         if(isTool){
-          msg.textContent = 'Thank you for getting in touch. I\'ll email you shortly to arrange your free consultation.';
+          msg.textContent = 'Thank you for getting in touch. I will email you shortly to arrange your free consultation.';
           if(BOOKING_LINK){ book.href = BOOKING_LINK; book.hidden = false; book.textContent = 'Book your free consultation'; }
         } else {
-          msg.textContent = 'I appreciate you choosing Conversion Review. Your analysis begins once payment is received.' + (link ? '' : ' I\'ll email you a PayPal payment link shortly.');
-          if(link){ pay.href = link; pay.hidden = false; }
+          msg.textContent = 'Thank you for your interest in Conversion Review. I will email you shortly to talk about your site. Bookings open soon, and no payment is needed yet.';
           if(isAdv){
-            msg.textContent += ' Your free consultation is optional, and we\'ll arrange it whenever suits you.';
+            msg.textContent += ' Your free consultation is optional, and we will arrange it whenever suits you.';
             if(BOOKING_LINK){ book.href = BOOKING_LINK; book.hidden = false; book.textContent = 'Book your optional consultation'; }
           }
         }
@@ -1092,7 +1040,7 @@
         btn.disabled = false; btn.textContent = 'Send my details';
         if(window.trackEvent){ trackEvent('form-error'); }
         status.className = 'form-status error';
-        status.innerHTML = 'Something went wrong on our side, and I\'m sorry for the trouble. Please email me at <a href="mailto:' + FORM_EMAIL + '" style="text-decoration:underline">' + FORM_EMAIL + '</a> and I\'ll sort it out.';
+        status.innerHTML = 'Something went wrong on our side, and I am sorry for the trouble. Please email me at <a href="mailto:' + FORM_EMAIL + '" style="text-decoration:underline">' + FORM_EMAIL + '</a> and I will sort it out.';
       });
   });
 })();
