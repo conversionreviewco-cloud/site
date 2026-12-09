@@ -570,7 +570,7 @@
 <!-- ANALYTICS (optional): create a free Umami Cloud account and add this website. Then paste the script they give you into the comment below and remove that comment's opening and closing markers.
      Keep data-do-not-track="true" so visitors who opt out of tracking are respected. -->
 <!--
-<script defer src="https://cloud.umami.is/script.js" data-website-id="YOUR-WEBSITE-ID" data-do-not-track="true"></script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="786d448d-6db8-41da-909e-ddb76bc262f2" data-do-not-track="true"></script>
 -->
 </head>
 <body>
@@ -998,6 +998,22 @@
 
   var status = document.getElementById('intakeStatus');
   var btn = document.getElementById('intakeSubmit');
+  function getSource(){
+    var p = new URLSearchParams(window.location.search);
+    var src = p.get('utm_source');
+    if(src){
+      src = src + (p.get('utm_medium') ? ' ' + p.get('utm_medium') : '');
+      try{ sessionStorage.setItem('cr_source', src); }catch(e){}
+      return src;
+    }
+    try{ var saved = sessionStorage.getItem('cr_source'); if(saved){ return saved; } }catch(e){}
+    var ref = document.referrer;
+    if(ref && ref.indexOf(window.location.hostname) === -1){
+      try{ return new URL(ref).hostname; }catch(e){ return ref; }
+    }
+    return 'direct';
+  }
+  getSource();
   form.addEventListener('submit', function(e){
     e.preventDefault();
     var data = new FormData(form);
@@ -1007,6 +1023,7 @@
     data.append('_subject', 'New request: ' + data.get('package'));
     data.append('_template', 'table');
     data.append('_captcha', 'false');
+    data.append('source', getSource());
     btn.disabled = true; btn.textContent = 'Sending…';
     status.className = 'form-status'; status.textContent = '';
     fetch('https://formsubmit.co/ajax/' + FORM_EMAIL, { method:'POST', headers:{'Accept':'application/json'}, body:data })
