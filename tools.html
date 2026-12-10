@@ -590,6 +590,8 @@
     margin-top:20px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;
     background:var(--navy-deep);border-radius:16px;padding:24px 28px;
   }
+  .tool-callout-actions{display:flex;gap:12px;flex-wrap:wrap;}
+  @media(max-width:640px){.tool-callout-actions{width:100%;flex-direction:column;}}
   .tool-callout p{color:#C9D2E3;font-size:16px;max-width:520px;}
   .tool-callout p strong{color:var(--white);font-weight:600;}
   .tool-more{background:var(--white);border:1px solid rgba(22,41,75,0.1);border-radius:20px;padding:40px 36px;max-width:820px;}
@@ -683,7 +685,10 @@
   </div>
   <div class="tool-callout reveal">
     <p><strong>Not sure which tool fits?</strong> Request a free consultation (up to 30 minutes) and I will help you find the right one, whether it is one of these or another tool.</p>
-    <a href="index.html?interest=tools#start" class="btn btn-gold">Request a free consultation</a>
+    <div class="tool-callout-actions">
+      <a href="index.html?interest=tools#start" class="btn btn-gold">Request a free consultation</a>
+      <a href="https://calendar.app.google/SBUMUC87HxiFvLc3A" class="btn btn-ghost-light" target="_blank" rel="noopener" data-umami-event="Book call" data-umami-event-location="tools page">Book a call</a>
+    </div>
   </div>
 </section>
 

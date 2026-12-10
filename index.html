@@ -533,6 +533,10 @@
   }
   .intake .btn{width:100%;justify-content:center;min-height:52px;font-size:16px;}
   .intake .btn[disabled]{opacity:.7;cursor:wait;}
+  .book-call{max-width:680px;margin:0 auto 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:18px 22px;border:1px dashed rgba(22,41,75,0.25);border-radius:16px;}
+  .book-call p{font-size:15px;color:var(--slate);flex:1 1 260px;}
+  .book-call p strong{color:var(--navy-deep);font-weight:600;}
+  @media(max-width:640px){.book-call .btn{width:100%;}}
   .form-note{font-size:12.5px;color:var(--slate-soft);text-align:center;}
   .form-status{font-size:14px;text-align:center;min-height:1.2em;color:var(--slate);}
   .form-status.error{color:#a33;}
@@ -750,6 +754,7 @@
       <p>Your analysis shows what to test. When you are ready to run tests, here are two platforms I work with. I can also advise on other tools if neither is the right fit, in a free call of up to 30 minutes, with partner rates where available.</p>
       <div class="partners-actions">
         <a href="#start" class="btn btn-gold" data-prefill="tools">Request a free consultation</a>
+        <a href="https://calendar.app.google/SBUMUC87HxiFvLc3A" class="btn btn-outline" target="_blank" rel="noopener" data-umami-event="Book call" data-umami-event-location="tools">Book a call</a>
       </div>
       <p class="partners-note">Some links are affiliate links, so I may earn a commission if you sign up.</p>
     </div>
@@ -791,6 +796,11 @@
     <span class="eyebrow">Get started</span>
     <h2>Tell me about your site</h2>
     <p>Thank you for getting in touch. It only takes a minute, and I will reply by email to confirm.</p>
+  </div>
+
+  <div class="book-call reveal">
+    <p><strong>Prefer to talk first?</strong> Book a free call and we can go through your site together.</p>
+    <a href="https://calendar.app.google/SBUMUC87HxiFvLc3A" class="btn btn-outline" target="_blank" rel="noopener" data-umami-event="Book call" data-umami-event-location="form">Book a free call</a>
   </div>
 
   <form id="intakeForm" class="intake reveal">
